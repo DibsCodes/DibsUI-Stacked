@@ -1,0 +1,12 @@
+# CurseForge packaging. The addon's files sit at the root of the repository, so the package is a single
+# DibsUI-Stacked folder holding them.
+package-as: DibsUI-Stacked
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+
+# It arranges DibsUI's bars, and its settings live in DibsUI-Options.
+required-dependencies:
+  - dibsui-options
+  # Add DibsUI's CurseForge slug here as well when the CurseForge project is set up.
