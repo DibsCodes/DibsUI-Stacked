@@ -8,5 +8,5 @@ manual-changelog:
 
 # It arranges DibsUI's bars, and its settings live in DibsUI-Options.
 required-dependencies:
+  - dibsui
   - dibsui-options
-  # Add DibsUI's CurseForge slug here as well when the CurseForge project is set up.
