@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: DibsUI-Stacked
 ## Author: Machine
-## Version: 0.1.0
+## Version: 0.1.1
 ## Notes: Puts DibsUI's player and target bars on the same side of the orb, one above the other.
 ## Dependencies: DibsUI-Options
 ## IconTexture: Interface\AddOns\DibsUI-Stacked\Media\AddonIcon

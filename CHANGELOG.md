@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- First beta on CurseForge. Same addon as 0.1.0
+
 ## 0.1.0
 
 - First version. Puts DibsUI's player and target bars on the same side of the orb: both on the left or both on the right, with the target or the player on top. The bottom frame is turned upside down onto the orb's bottom half, with its name and buffs or debuffs under it
