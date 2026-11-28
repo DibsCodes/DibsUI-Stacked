@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.1.1
+## 0.1.2
 
 - First beta on CurseForge. Same addon as 0.1.0
+
+## 0.1.1
+
+- Not released on CurseForge. Same addon as 0.1.0
 
 ## 0.1.0
 

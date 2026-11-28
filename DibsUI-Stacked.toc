@@ -1,9 +1,10 @@
 ## Interface: 16001
 ## Title: DibsUI-Stacked
 ## Author: Machine
-## Version: 0.1.1
+## Version: 0.1.2
 ## Notes: Puts DibsUI's player and target bars on the same side of the orb, one above the other.
 ## Dependencies: DibsUI-Options
+## X-Curse-Project-ID: 1833897
 ## IconTexture: Interface\AddOns\DibsUI-Stacked\Media\AddonIcon
 
 Core.lua
