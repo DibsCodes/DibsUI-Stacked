@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3
+
+- Buffs you place yourself, such as the target's buffs that sit on the orb when the bars are stacked, now show in front of the orb instead of behind it
+- While frames are unlocked, the buff and focus frame drag handles sit above DibsUI's own, so dragging the target's buffs no longer moves the whole frame
+
 ## 0.1.2
 
 - First beta on CurseForge. Same addon as 0.1.0

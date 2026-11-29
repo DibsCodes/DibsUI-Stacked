@@ -155,6 +155,8 @@ events:SetScript("OnEvent", function(self, event, arg1)
 			LoadSettings()
 		end
 	elseif event == "PLAYER_LOGIN" then
+		-- DibsUI has built its frames by now (Layering.lua).
+		ns.FixLayering()
 		-- Every addon has loaded by now, so whether DibsUI took the arrangement is known.
 		local problem = ns.GetProblem()
 		if problem and ns.db.barSides ~= "split" then
